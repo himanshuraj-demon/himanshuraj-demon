@@ -39,7 +39,7 @@ Currently focused on **Full Stack Development, Backend Engineering, DSA and scal
 
 ### ⚙️ Backend Development
 
-<p align="center"> <img src="https://skillicons.dev/icons?i=nodejs,express,flask" /> </p>
+<p align="center"> <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs" /> </p>
 
 **Backend Focus**
 
@@ -49,7 +49,7 @@ Currently focused on **Full Stack Development, Backend Engineering, DSA and scal
 
 ### 🗄️ Databases
 
-<p align="center"> <img src="https://skillicons.dev/icons?i=mongodb,mysql" /> </p>
+<p align="center"> <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis" /> </p>
 
 **Database Concepts**
 
